@@ -1,0 +1,52 @@
+#include <physical_layouts.dtsi>
+
+/ {
+    physical_layout_pteron_unibody: physical_layout_pteron_unibody {
+        compatible = "zmk,physical-layout";
+        display-name = "Pteron_Unibody";
+        keys  //                     w   h    x    y     rot    rx    ry
+            = <&key_physical_attrs 100 100    0   25       0     0    25>
+            , <&key_physical_attrs 100 100  100   13       0   100    13>
+            , <&key_physical_attrs 100 100  200    0       0   200     0>
+            , <&key_physical_attrs 100 100  300   13       0   300    13>
+            , <&key_physical_attrs 100 100  400   25       0   400    25>
+            , <&key_physical_attrs 100 100  500   13       0   500    13>
+            , <&key_physical_attrs 100 100  600   25       0   600    25>
+            , <&key_physical_attrs 100 100  700   25       0   700    25>
+            , <&key_physical_attrs 100 100  800   13       0   800    13>
+            , <&key_physical_attrs 100 100  900    0       0   900     0>
+            , <&key_physical_attrs 100 100 1125   25       0  1125    25>
+            , <&key_physical_attrs 100 100 1225    0       0  1225     0>
+            , <&key_physical_attrs 100 100 1325    0       0  1325     0>
+            , <&key_physical_attrs 100 100 1425   25       0  1425    25>
+            , <&key_physical_attrs 100 100 1125  275       0  1125   275>
+            , <&key_physical_attrs 100 100 1400  275       0  1400   275>
+            , <&key_physical_attrs 100 100    0  125       0     0   125>
+            , <&key_physical_attrs 100 100  100  113       0   100   113>
+            , <&key_physical_attrs 100 100  200  100       0   200   100>
+            , <&key_physical_attrs 100 100  300  113       0   300   113>
+            , <&key_physical_attrs 100 100  400  125       0   400   125>
+            , <&key_physical_attrs 100 100  500  113       0   500   113>
+            , <&key_physical_attrs 100 100  600  125       0   600   125>
+            , <&key_physical_attrs 100 100  700  125       0   700   125>
+            , <&key_physical_attrs 100 100  800  113       0   800   113>
+            , <&key_physical_attrs 100 100  900  100       0   900   100>
+            , <&key_physical_attrs 100 100    0  225       0     0   225>
+            , <&key_physical_attrs 100 100  100  213       0   100   213>
+            , <&key_physical_attrs 100 100  200  200       0   200   200>
+            , <&key_physical_attrs 100 100  300  213       0   300   213>
+            , <&key_physical_attrs 100 100  400  225       0   400   225>
+            , <&key_physical_attrs 100 100  500  213       0   500   213>
+            , <&key_physical_attrs 100 100  600  225       0   600   225>
+            , <&key_physical_attrs 100 100  700  225       0   700   225>
+            , <&key_physical_attrs 100 100  800  213       0   800   213>
+            , <&key_physical_attrs 100 100  900  200       0   900   200>
+            , <&key_physical_attrs 100 100  250  325       0   250   325>
+            , <&key_physical_attrs 100 100  350  350       0   350   350>
+            , <&key_physical_attrs 100 100  450  375       0   450   375>
+            , <&key_physical_attrs 100 100  550  375       0   550   375>
+            , <&key_physical_attrs 100 100  650  350       0   650   350>
+            , <&key_physical_attrs 100 100  750  325       0   750   325>
+            ;
+    };
+};

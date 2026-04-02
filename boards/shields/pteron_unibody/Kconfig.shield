@@ -1,0 +1,8 @@
+config SHIELD_PTERON_UNIBODY_LEFT
+    def_bool $(shields_list_contains,pteron_unibody_left)
+  
+config SHIELD_PTERON_UNIBODY_RIGHT
+    def_bool $(shields_list_contains,pteron_unibody_right)
+  
+config SHIELD_PTERON_UNIBODY_DONGLE
+    def_bool $(shields_list_contains,pteron_unibody_dongle)
